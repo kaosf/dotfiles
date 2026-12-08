@@ -130,8 +130,8 @@ if [ -z $ANTIGEN_DISABLE ]; then
   fi
 fi
 
-[ -f ~/.zshrc-local ] && . ~/.zshrc-local
-[ -f ~/.aliases-local ] && . ~/.aliases-local
+if [ -f ~/.zshrc-local ]; then source ~/.zshrc-local; fi
+if [ -f ~/.aliases-local ]; then source ~/.aliases-local; fi
 
 # For profile
 #if (which zprof > /dev/null 2>&1) ;then
