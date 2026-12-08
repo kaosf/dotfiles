@@ -120,7 +120,9 @@ if [ -z $ANTIGEN_DISABLE ]; then
   # Install by
   # curl -L git.io/antigen > ~/.antigen.zsh
   # ref. https://antigen.sharats.me/
-  if [ -f $HOME/.antigen.zsh ] && sha256sum --quiet -c <(echo '3fc9472388232ecb7cf2c6d28f06109d857afa1c1897ce1bbeed40aced6e6518  '$HOME'/.antigen.zsh'); then
+  # ref. checksum https://github.com/zsh-users/antigen/releases/tag/v2.3.0
+  # ref. checksum commit hash (verified) https://github.com/zsh-users/antigen/commit/235311dbd282bd18dce1e965b3e9ffb13af04da2
+  if [ -f $HOME/.antigen.zsh ] && sha256sum --quiet -c <(echo '0f4e32690e75ec2839dacfc2f63447a2a1fe80767f24a1210fa318ff2ae5035e  '$HOME'/.antigen.zsh'); then
     source $HOME/.antigen.zsh
     # ref. https://github.com/zsh-users/zsh-autosuggestions
     antigen bundle zsh-users/zsh-autosuggestions
