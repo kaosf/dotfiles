@@ -560,6 +560,7 @@ awful.rules.rules = {
           "Pcmanfm",
           "Gnome-mplayer",
           "Gvim",
+          "neovide",
 
           "Arandr",
           "Blueman-manager",
