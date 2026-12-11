@@ -584,6 +584,9 @@ awful.rules.rules = {
         }
       }, properties = { floating = true }},
 
+    -- For pseudo GUI Neovim by `exec /usr/bin/lxterminal --no-remote --title=LXTerminal-Neovim -e /usr/bin/nvim "$@"`.
+    { rule = { name = "LXTerminal-Neovim" }, properties = { floating = true } },
+
     -- Add titlebars to normal clients and dialogs
     { rule_any = {type = { "normal", "dialog" }
       }, properties = { titlebars_enabled = false }
