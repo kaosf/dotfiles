@@ -48,6 +48,10 @@ fi
 if [ ! -f $HOME/.config/awesome/theme.lua ]; then
   ln -sf $PWD/.config/awesome/theme.lua $HOME/.config/awesome/theme.lua
 fi
+if which magick > /dev/null && ! test -f $HOME/.config/awesome/wallpaper; then
+  magick -size 1x1 xc:'#000000' -strip -define png:exclude-chunks=all $HOME/.config/awesome/wallpaper.png
+  mv $HOME/.config/awesome/wallpaper.png $HOME/.config/awesome/wallpaper
+fi
 
 mkdir -p $HOME/.config/openbox
 if [ ! -f $HOME/.config/openbox/rc.xml.orig ]; then
