@@ -38,4 +38,4 @@ peco-select-history() {
 }
 bind -x '"\C-r": peco-select-history'
 
-[ -f $HOME/.bashrc-local ] && . $HOME/.bashrc-local
+if [ -f $HOME/.bashrc-local ]; then . $HOME/.bashrc-local; fi
