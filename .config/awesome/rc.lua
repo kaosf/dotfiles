@@ -684,3 +684,6 @@ end
 awful.util.spawn_with_shell("pgrep nm-applet || nm-applet")
 awful.util.spawn_with_shell("pgrep fcitx5 || fcitx5 -d")
 awful.util.spawn_with_shell("pgrep xfce4-power-manager > /dev/null || xfce4-power-manager &")
+
+-- Additional local configurations
+pcall(dofile, os.getenv("HOME") .. "/.config/awesome/rc-local.lua")
